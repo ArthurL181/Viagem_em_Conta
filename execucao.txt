@@ -1,0 +1,55 @@
+===== EXECUCAO 03/12/2026 12:11:37,94 ===== 
+emulador iniciado 
+Found 4 connected devices:
+  sdk gphone64 x86 64 (mobile) • emulator-5554 • android-x64    • Android 17 (API 37) (emulator)
+  Windows (desktop)            • windows       • windows-x64    • Microsoft Windows [versÆo 10.0.26300.9974]
+  Chrome (web)                 • chrome        • web-javascript • Google Chrome 156.0.8078.48
+  Edge (web)                   • edge          • web-javascript • Microsoft Edge 156.0.4314.58
+
+Run "flutter emulators" to list and start any available device emulators.
+
+If you expected another device to be detected, please run "flutter doctor" to diagnose potential issues. You may also try increasing the time to wait for connected devices with the "--device-timeout" flag. Visit https://flutter.dev/setup/ for troubleshooting tips.
+===== BUILD APK DEBUG ===== 
+Running Gradle task 'assembleDebug'...                          
+WARNING: The SDK Manager CLI tool (sdkmanager) is deprecated. Android CLI will be used instead.
+The 'android' binary can also be found in the cmdline-tools directory, and 'android sdk' is the replacement for 'sdkmanager'.
+To learn more about the Android CLI and how to use it, see the documentation (https://d.android.com/tools/agents/android-cli)
+
+Tip: For the best experience using Android CLI with agents, we strongly recommend running android init to install the necessary skills and resources.
+
+Downloading Android CLI...
+Unpacking embedded installation...
+
+Terms of Service and License Agreement for the Android Software Development Kit
+
+https://developer.android.com/studio/terms
+
+Google collects usage data for the Android CLI, such as commands, sub-commands, and flags used. This data does not include custom parameters or identifiable information. This information helps improve the tool and is collected in accordance with Google's Privacy Policy.
+
+https://policies.google.com/privacy
+
+Disable Android CLI metrics collection by using the --no-metrics flag.
+
+Tip: For the best experience using Android CLI with agents, we strongly recommend running android init to install the necessary skills and resources.
+Package ndk not found.
+Package 28.2.13676358 not found.
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Build file 'C:\Users\ogdan\Downloads\viagem_em_conta\viagem_em_conta\android\build.gradle.kts' line: 19
+
+* What went wrong:
+A problem occurred configuring project ':app'.
+> Android sdkmanager did not install NDK 28.2.13676358 into C:\Users\ogdan\AppData\Local\Android\sdk.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 16m 34s
+Running Gradle task 'assembleDebug'...                           1004,9s
+Gradle task assembleDebug failed with exit code 1
+build exit=1 

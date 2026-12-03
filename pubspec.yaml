@@ -1,0 +1,43 @@
+name: viagem_em_conta
+description: Controle de gastos de viagens em grupo, offline-first com Supabase.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Gerenciamento de estado (padrão Cubit)
+  flutter_bloc: ^8.1.6
+
+  # Banco local
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.4
+
+  # API REST (Supabase) e sessão
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+
+  # Offline-first: monitorar conexão
+  connectivity_plus: ^6.0.5
+
+  # Recurso nativo: câmera e galeria
+  image_picker: ^1.1.2
+
+  # Utilitários
+  uuid: ^4.4.2
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

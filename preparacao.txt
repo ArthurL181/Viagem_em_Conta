@@ -1,0 +1,122 @@
+===== PREPARACAO 03/12/2026 12:03:52,25 ===== 
+licencas exit=0 
+===== FLUTTER CREATE ===== 
+Recreating project ....
+Got dependencies.
+Upgrading analysis_options.yaml to exclude build and platform directories.
+Wrote 3 files.
+
+All done!
+You can find general documentation for Flutter at: https://docs.flutter.dev/
+Detailed API documentation is available at: https://api.flutter.dev/
+If you prefer video documentation, consider: https://www.youtube.com/c/flutterdev
+
+In order to run your application, type:
+
+  $ flutter run
+
+Your application code is in .\lib\main.dart.
+
+===== PUB GET ===== 
+Resolving dependencies...
+Downloading packages...
+  bloc 8.1.4 (9.2.2 available)
+  connectivity_plus 6.1.5 (7.3.2 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  dbus 0.7.15 (0.8.1 available)
+  flutter_bloc 8.1.6 (9.1.2 available)
+  flutter_lints 4.0.0 (6.0.0 available)
+  lints 4.0.0 (6.1.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  nm 0.5.0 (0.6.0 available)
+  test_api 0.7.14 (0.7.15 available)
+  vector_math 2.4.3 (2.4.4 available)
+Got dependencies!
+11 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+===== ANALYZE ===== 
+Analyzing viagem_em_conta...                                    
+
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\app.dart:1:1 - deprecated_member_use
+   info - 'GlobalMaterialLocalizations' is deprecated and shouldn't be used. Use GlobalMaterialLocalizations from package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\app.dart:20:31 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\main.dart:2:1 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\screens\categoria_form_screen.dart:1:1 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\screens\categorias_screen.dart:1:1 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\screens\despesa_detalhe_screen.dart:1:1 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\screens\despesa_form_screen.dart:3:1 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\screens\despesa_form_screen.dart:198:15 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\screens\despesa_form_screen.dart:218:15 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\screens\login_screen.dart:1:1 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\screens\participante_form_screen.dart:1:1 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\screens\viagem_detalhe_screen.dart:1:1 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\screens\viagem_form_screen.dart:1:1 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\screens\viagens_screen.dart:1:1 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\widgets\comprovante_imagem.dart:3:1 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\widgets\dialogos.dart:1:1 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\widgets\estado_lista.dart:1:1 - deprecated_member_use
+   info - 'package:flutter/material.dart' is deprecated and shouldn't be used. Use package:material_ui/material_ui.dart instead. This feature was deprecated after v3.47.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\ui\widgets\sync_indicator.dart:1:1 - deprecated_member_use
+
+18 issues found. (ran in 59.7s)
+===== DOCTOR ===== 
+[√] Flutter (Channel stable, 3.50.1, on Microsoft Windows [versÆo 10.0.26300.9974], locale pt-BR) [301ms]
+    • Flutter version 3.50.1 on channel stable at C:\src\flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision ae9b586f34 (2 weeks ago), 2026-11-18 17:01:07 -0800
+    • Engine revision 4d35714800
+    • Dart version 3.14.0
+    • DevTools version 2.61.0
+    • Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, enable-record-use, enable-swift-package-manager, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+
+[√] Windows Version (Windows 11 or higher, 26H2, 2009) [1.363ms]
+
+[√] Android toolchain - develop for Android devices (Android SDK version 36.0.0) [1.006ms]
+    • Android SDK at C:\Users\ogdan\AppData\Local\Android\sdk
+    • Emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+    • Platform android-37.0, build-tools 36.0.0
+    • Java binary at: C:\Program Files\Android\Android Studio\jbr\bin\java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    • Java version OpenJDK Runtime Environment (build 25.0.4.1+-16960414-b635.79)
+    • All Android licenses accepted.
+
+[√] Chrome - develop for the web [21ms]
+    • Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[X] Visual Studio - develop Windows apps [20ms]
+    X Visual Studio not installed; this is necessary to develop Windows apps.
+      Download at https://visualstudio.microsoft.com/downloads/.
+      Please install the "Desktop development with C++" workload, including all of its default components
+
+[√] Connected device (3 available) [489ms]
+    • Windows (desktop) • windows • windows-x64    • Microsoft Windows [versÆo 10.0.26300.9974]
+    • Chrome (web)      • chrome  • web-javascript • Google Chrome 156.0.8078.48
+    • Edge (web)        • edge    • web-javascript • Microsoft Edge 156.0.4314.58
+
+[√] Network resources [603ms]
+    • All expected network resources are available.
+
+! Doctor found issues in 1 category.
+===== EMULATORS ===== 
+2 available emulators:
+
+Id                    • Name                  • Manufacturer • Platform
+
+Medium_Phone_API_37.0 • Medium Phone API 37.0 • Generic      • android
+Pixel_8               • Pixel 8               • Google       • android
+
+To run an emulator, run 'flutter emulators --launch <emulator id>'.
+To create a new emulator, run 'flutter emulators --create [--name xyz]'.
+
+You can find more information on managing emulators at the links below:
+  https://developer.android.com/studio/run/managing-avds
+  https://developer.android.com/studio/command-line/avdmanager
+===== DEVICES ===== 
+Found 3 connected devices:
+  Windows (desktop) • windows • windows-x64    • Microsoft Windows [versÆo 10.0.26300.9974]
+  Chrome (web)      • chrome  • web-javascript • Google Chrome 156.0.8078.48
+  Edge (web)        • edge    • web-javascript • Microsoft Edge 156.0.4314.58
+
+Run "flutter emulators" to list and start any available device emulators.
+
+If you expected another device to be detected, please run "flutter doctor" to diagnose potential issues. You may also try increasing the time to wait for connected devices with the "--device-timeout" flag. Visit https://flutter.dev/setup/ for troubleshooting tips.
+===== FIM ===== 

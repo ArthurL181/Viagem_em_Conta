@@ -1,0 +1,39 @@
+===== DATA =====
+03/12/2026 
+10:19
+===== WHERE =====
+INFORMAÇÕES: não foi possível localizar arquivos para o(s) padrão(ões) especificado(s).
+INFORMAÇÕES: não foi possível localizar arquivos para o(s) padrão(ões) especificado(s).
+INFORMAÇÕES: não foi possível localizar arquivos para o(s) padrão(ões) especificado(s).
+C:\Program Files\Git\cmd\git.exe
+INFORMAÇÕES: não foi possível localizar arquivos para o(s) padrão(ões) especificado(s).
+===== PASTAS COMUNS DO FLUTTER =====
+===== VARIAVEIS =====
+JAVA_HOME=
+ANDROID_HOME=
+ANDROID_SDK_ROOT=
+===== ANDROID STUDIO / SDK =====
+===== JAVA =====
+'java' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+===== GIT =====
+git version 2.56.0.windows.3
+===== FLUTTER VERSION =====
+'flutter' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+===== DART VERSION =====
+'dart' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+===== FLUTTER DOCTOR =====
+'flutter' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+===== FLUTTER DEVICES =====
+'flutter' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+===== FLUTTER EMULATORS =====
+'flutter' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+===== ADB DEVICES =====
+'adb' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+===== FIM =====
