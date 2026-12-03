@@ -7,6 +7,16 @@ set "ADB=%LOCALAPPDATA%\Android\sdk\platform-tools\adb.exe"
 set "LOG=%~dp0execucao.txt"
 echo ===== EXECUCAO %date% %time% ===== > "%LOG%"
 
+if not exist "%LOCALAPPDATA%\Android\sdk\ndk\28.2.13676358\source.properties" (
+  echo NDK 28.2.13676358 nao instalado >> "%LOG%"
+  echo.
+  echo FALTA O NDK 28.2.13676358 - instale pelo Android Studio:
+  echo SDK Manager - aba SDK Tools - marque Show Package Details
+  echo NDK Side by side - marque 28.2.13676358 - Apply
+  pause
+  exit /b 1
+)
+echo NDK ok >> "%LOG%"
 echo.
 echo [1/4] Abrindo o emulador Pixel_8...
 call flutter emulators --launch Pixel_8 >> "%LOG%" 2>&1

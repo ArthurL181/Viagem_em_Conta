@@ -1,0 +1,11 @@
+===== PREPARAR APRESENTACAO 03/12/2026 14:53:40,08 ===== 
+===== ACCEL CHECK ===== 
+accel:
+0
+WHPX(10.0.26300) is installed and usable.
+accel
+emulador ligado 
+===== BUILD RELEASE ===== 
+Running Gradle task 'assembleRelease'...                        
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 4900 bytes (99.7% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+^C

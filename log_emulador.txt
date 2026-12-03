@@ -1,0 +1,89 @@
+List of devices attached
+emulator-5554	device
+
+===== APP EM PRIMEIRO PLANO ===== 
+    topResumedActivity=ActivityRecord{24265778 u0 br.com.viagememconta.viagem_em_conta/.MainActivity t10}
+===== PROCESSO DO APP ===== 
+20646
+===== LOGCAT FLUTTER E ERROS ===== 
+--------- beginning of system
+12-03 14:33:32.859 11531 11680 E MobileRadioPowerStatsCollector: Cannot acquire ModemActivityInfo
+--------- beginning of main
+12-03 14:33:46.590 14102 14300 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[NexusLauncherActivity]#12) as ready
+12-03 14:33:46.602 14102 14300 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[NexusLauncherActivity]#13) as ready
+12-03 14:33:47.250 11531 14088 E libbinder.IPCThreadState: Binder transaction failure. id: 1489401, cmd: BR_DEAD_REPLY (29189), error: -22 (Invalid argument)
+12-03 14:34:03.117 11531 12034 E libbinder.IPCThreadState: Binder transaction failure. id: 1490578, cmd: BR_DEAD_REPLY (29189), error: -3 (No such process)
+12-03 14:34:14.340 11531 12701 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 14:34:24.861 15850 16030 E Finsky  : [96] Unexpected android-id = 0
+12-03 14:34:27.748 15850 16030 E Volley  : [96] mtl.a: Unexpected response code 400 for https://play-fe.googleapis.com/fdfe/moduleDelivery
+12-03 14:34:28.013 17733 20549 E DynamicModuleDownloader: Zapp module request failed: 1,-5007
+12-03 14:34:38.678 11531 11966 E Nl80211Native: getChannelsMhzForBand: Wiphy index not recorded for band 8
+12-03 14:34:38.678 11531 11966 E Nl80211Native: getChannelsMhzForBand: Wiphy index not recorded for band 16
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: No service published for: persistent_data_block
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: persistent_data_block
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:176)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$91.createService(SystemServiceRegistry.java:1299)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$91.createService(SystemServiceRegistry.java:1296)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$StaticServiceFetcher.getService(SystemServiceRegistry.java:2863)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:2297)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2450)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.content.Context.getSystemService(Context.java:4916)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at com.android.server.pm.PackageInstallerSession.markAsSealed(PackageInstallerSession.java:2651)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at com.android.server.pm.PackageInstallerSession.commit(PackageInstallerSession.java:2401)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.content.pm.PackageInstaller$Session.commit(PackageInstaller.java:2345)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at com.android.server.pm.PackageManagerShellCommand.doCommitSession(PackageManagerShellCommand.java:4459)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at com.android.server.pm.PackageManagerShellCommand.doRunInstall(PackageManagerShellCommand.java:1656)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at com.android.server.pm.PackageManagerShellCommand.runInstall(PackageManagerShellCommand.java:1577)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:249)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.os.ShellCommand.exec(ShellCommand.java:39)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onShellCommand(PackageManagerService.java:7069)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.os.Binder.shellCommand(Binder.java:1088)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.os.Binder.onTransact(Binder.java:946)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:4786)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:7053)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.os.Binder.execTransactInternal(Binder.java:1369)
+12-03 14:34:44.594 11531 13261 E SystemServiceRegistry: 	at android.os.Binder.execTransact(Binder.java:1323)
+12-03 14:34:44.602 11531 13261 E SystemServiceRegistry: Manager wrapper not available: persistent_data_block
+12-03 14:34:46.370 11531 20575 E AppOps  : package pm not found, can't check for attributionTag null
+12-03 14:34:46.370 11531 20575 E AppOps  : Bad call made by uid 1000. Package "pm" does not belong to uid 1000.
+12-03 14:34:46.398 11531 20575 E AppOps  : Cannot noteOperation: non-application UID 1000
+12-03 14:34:47.202 11531 11838 E AtomicFile: Failed to rename /data/system/install_sessions.xml.new to /data/system/install_sessions.xml
+12-03 14:34:47.310 11531 11973 E AppOps  : attributionTag VCN not declared in manifest of android
+12-03 14:34:48.382 11531 13261 E AppOps  : attributionTag VCN not declared in manifest of android
+12-03 14:34:48.650 13627 13627 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-03 14:34:51.386 13627 13627 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-03 14:34:51.702 13627 13627 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-03 14:34:52.306 11531 12152 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION, user: 0
+12-03 14:34:52.658 11531 12152 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_DEPENDENCY_INSTALLER, user: 0
+12-03 14:34:53.603 11531 12152 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET, user: 0
+12-03 14:34:56.413 11531 12925 E WindowOrganizerController: Attempting to externally change a non-organized container: Task{c12fa64 #9 type=standard I=br.com.viagememconta.viagem_em_conta/.MainActivity}={handlePackageUpdate:false,} playercount=2 taskorg=android.window.ITaskOrganizer$Stub$Proxy@78783e7
+12-03 14:34:59.661 11531 12701 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-03 14:35:00.644   539   539 E BpTransactionCompletedListener: Failed to transact (-32)
+12-03 14:35:00.649   539   539 E BpTransactionCompletedListener: Failed to transact (-32)
+12-03 14:35:08.661 15850 15889 E Finsky  : [55] Unexpected android-id = 0
+12-03 14:35:08.691 15850 15889 E Finsky  : [55] [PLUS] Failed to trigger NOW urgency sync
+12-03 14:35:08.691 15850 15889 E Finsky  : java.lang.IllegalStateException: Cannot sync with 0 Android ID
+12-03 14:35:08.691 15850 15889 E Finsky  : 	at ayur.a(PG:59)
+12-03 14:35:08.691 15850 15889 E Finsky  : 	at ayun.a(PG:1970)
+12-03 14:35:08.691 15850 15889 E Finsky  : 	at bldz.d(PG:3)
+12-03 14:35:08.691 15850 15889 E Finsky  : 	at bleb.run(PG:47)
+12-03 14:35:08.691 15850 15889 E Finsky  : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-03 14:35:08.691 15850 15889 E Finsky  : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-03 14:35:08.691 15850 15889 E Finsky  : 	at vag.run(PG:639)
+12-03 14:35:08.691 15850 15889 E Finsky  : 	at java.lang.Thread.run(Thread.java:1572)
+12-03 14:35:08.701 15850 15891 E Finsky  : [57] [SIM] Error refreshing carrier properties
+12-03 14:35:08.701 15850 15891 E Finsky  : java.lang.IllegalStateException: Cannot sync with 0 Android ID
+12-03 14:35:08.701 15850 15891 E Finsky  : 	at ayur.a(PG:59)
+12-03 14:35:08.701 15850 15891 E Finsky  : 	at ayun.a(PG:1970)
+12-03 14:35:08.701 15850 15891 E Finsky  : 	at bldz.d(PG:3)
+12-03 14:35:08.701 15850 15891 E Finsky  : 	at bleb.run(PG:47)
+12-03 14:35:08.701 15850 15891 E Finsky  : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-03 14:35:08.701 15850 15891 E Finsky  : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-03 14:35:08.701 15850 15891 E Finsky  : 	at vag.run(PG:639)
+12-03 14:35:08.701 15850 15891 E Finsky  : 	at java.lang.Thread.run(Thread.java:1572)
+12-03 14:35:24.549 20646 20686 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(105)] Using the Impeller rendering backend (OpenGLES).
+12-03 14:35:25.000 20646 20693 I flutter : The Dart VM service is listening on http://127.0.0.1:37037/pd0Ayn5RoIQ=/
+12-03 14:37:18.438 11531 11966 E Nl80211Native: getChannelsMhzForBand: Wiphy index not recorded for band 8
+12-03 14:37:18.438 11531 11966 E Nl80211Native: getChannelsMhzForBand: Wiphy index not recorded for band 16
+12-03 14:37:45.438 11531 20802 E GnssPsdsDownloader: No Long-Term PSDS servers were specified in the GnssConfiguration
