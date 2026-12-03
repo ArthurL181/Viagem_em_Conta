@@ -1,17 +1,2 @@
-===== EXECUCAO 03/12/2026 15:17:42,42 ===== 
+===== EXECUCAO 03/12/2026 19:33:24,90 ===== 
 NDK ok 
-emulador iniciado 
-Found 4 connected devices:
-  sdk gphone64 x86 64 (mobile) • emulator-5554 • android-x64    • Android 17 (API 37) (emulator)
-  Windows (desktop)            • windows       • windows-x64    • Microsoft Windows [versÆo 10.0.26300.9974]
-  Chrome (web)                 • chrome        • web-javascript • Google Chrome 158.0.8127.89
-  Edge (web)                   • edge          • web-javascript • Microsoft Edge 156.0.4314.58
-
-Run "flutter emulators" to list and start any available device emulators.
-
-If you expected another device to be detected, please run "flutter doctor" to diagnose potential issues. You may also try increasing the time to wait for connected devices with the "--device-timeout" flag. Visit https://flutter.dev/setup/ for troubleshooting tips.
-===== BUILD APK DEBUG ===== 
-Running Gradle task 'assembleDebug'...                            402,3s
-√ Built build\app\outputs\flutter-apk\app-debug.apk
-build exit=0 
-===== FLUTTER RUN ===== 
